@@ -1,0 +1,4 @@
+# This PC has no Windows SDK for the MSVC linker, so build with the self-contained GNU toolchain.
+[toolchain]
+channel = "stable-x86_64-pc-windows-gnu"
+profile = "minimal"
